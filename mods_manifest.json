@@ -61,16 +61,6 @@
       "hash": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
       "hash_type": "sha1",
       "name": "Lithium"
-    },
-    {
-      "id": "nvQzSEkH",
-      "side": "both",
-      "project_id": "nvQzSEkH",
-      "name": "Jade 🔍",
-      "file_name": "Jade-mc26.4-Fabric-26.4.1.jar",
-      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/b5M4b86v/Jade-mc26.4-Fabric-26.4.1.jar",
-      "hash": "e75442ab5f17e204bdfde2ccf8ba74ca6ca27553",
-      "hash_type": "sha1"
     }
   ]
 }
