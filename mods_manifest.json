@@ -3,6 +3,16 @@
   "fabric_loader_version": "0.20.1",
   "mods": [
     {
+      "id": "1bokaNcj",
+      "side": "client",
+      "project_id": "1bokaNcj",
+      "name": "Xaero's Minimap",
+      "file_name": "xaerominimap-fabric-26.4-26.6.3.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/w99BTmsz/xaerominimap-fabric-26.4-26.6.3.jar",
+      "hash": "fbb9141720496c351fa5f5f1fc697946e205f2cc",
+      "hash_type": "sha1"
+    },
+    {
       "id": "7vxePowz",
       "side": "both",
       "project_id": "7vxePowz",
@@ -21,6 +31,16 @@
       "hash": "db5d21e783f2cf8d8beaaca2e4e41acf39368463",
       "hash_type": "sha1",
       "name": "Sodium"
+    },
+    {
+      "id": "NcUtCpym",
+      "side": "client",
+      "project_id": "NcUtCpym",
+      "name": "Xaero's World Map",
+      "file_name": "xaeroworldmap-fabric-26.4-1.47.3.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/jFwer8LR/xaeroworldmap-fabric-26.4-1.47.3.jar",
+      "hash": "04e5407144dfee88687fa2d89918184b30cbd4c9",
+      "hash_type": "sha1"
     },
     {
       "id": "fabric-api",
