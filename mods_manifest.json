@@ -3,6 +3,16 @@
   "fabric_loader_version": "0.20.1",
   "mods": [
     {
+      "id": "7vxePowz",
+      "side": "both",
+      "project_id": "7vxePowz",
+      "name": "Farmer's Delight Refabricated",
+      "file_name": "FarmersDelight-26.4-3.6.30+refabricated.jar",
+      "url": "https://cdn.modrinth.com/data/7vxePowz/versions/jze52q20/FarmersDelight-26.4-3.6.30%2Brefabricated.jar",
+      "hash": "59090bf69216da94caa9f0ac0249e03716cafc49",
+      "hash_type": "sha1"
+    },
+    {
       "id": "AANobbMI",
       "side": "client",
       "project_id": "AANobbMI",
@@ -31,6 +41,16 @@
       "hash": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
       "hash_type": "sha1",
       "name": "Lithium"
+    },
+    {
+      "id": "nvQzSEkH",
+      "side": "both",
+      "project_id": "nvQzSEkH",
+      "name": "Jade 🔍",
+      "file_name": "Jade-mc26.4-Fabric-26.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/b5M4b86v/Jade-mc26.4-Fabric-26.4.1.jar",
+      "hash": "e75442ab5f17e204bdfde2ccf8ba74ca6ca27553",
+      "hash_type": "sha1"
     }
   ]
 }
