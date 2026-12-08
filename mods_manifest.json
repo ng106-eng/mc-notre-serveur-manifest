@@ -19,6 +19,15 @@
       "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar",
       "hash": "76cd786b058279e8a8d40d1947d6f0adca03e577",
       "hash_type": "sha1"
+    },
+    {
+      "id": "gvQqBUqZ",
+      "side": "both",
+      "project_id": "gvQqBUqZ",
+      "file_name": "lithium-fabric-0.27.0+mc26.4.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
+      "hash": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
+      "hash_type": "sha1"
     }
   ]
 }
