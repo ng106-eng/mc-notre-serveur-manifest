@@ -43,6 +43,16 @@
       "hash_type": "sha1"
     },
     {
+      "id": "eXts2L7r",
+      "side": "both",
+      "project_id": "eXts2L7r",
+      "name": "Text Placeholder API",
+      "file_name": "placeholder-api-3.3.0+26.4.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/JQNA7QrS/placeholder-api-3.3.0%2B26.4.jar",
+      "hash": "3abf549cfd0886e80ba4956faa4e04fa1ff09b28",
+      "hash_type": "sha1"
+    },
+    {
       "id": "fabric-api",
       "side": "both",
       "project_id": "P7dR8mSH",
@@ -61,6 +71,16 @@
       "hash": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
       "hash_type": "sha1",
       "name": "Lithium"
+    },
+    {
+      "id": "mOgUt4GM",
+      "side": "client",
+      "project_id": "mOgUt4GM",
+      "name": "Mod Menu",
+      "file_name": "modmenu-22.0.0-rc.1.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/hlDwy5VJ/modmenu-22.0.0-rc.1.jar",
+      "hash": "d78afff988ee8d0a060485214e433d7b6e3fd486",
+      "hash_type": "sha1"
     }
   ]
 }
