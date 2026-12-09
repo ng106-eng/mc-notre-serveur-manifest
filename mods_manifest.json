@@ -71,16 +71,6 @@
       "hash": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
       "hash_type": "sha1",
       "name": "Lithium"
-    },
-    {
-      "id": "mOgUt4GM",
-      "side": "client",
-      "project_id": "mOgUt4GM",
-      "name": "Mod Menu",
-      "file_name": "modmenu-22.0.0-rc.1.jar",
-      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/hlDwy5VJ/modmenu-22.0.0-rc.1.jar",
-      "hash": "d78afff988ee8d0a060485214e433d7b6e3fd486",
-      "hash_type": "sha1"
     }
   ]
 }
