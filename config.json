@@ -6,5 +6,5 @@
   "remote_config_url": "https://raw.githubusercontent.com/ng106-eng/mc-notre-serveur-manifest/refs/heads/main/config.json",
   "remote_manifest_url": "https://raw.githubusercontent.com/ng106-eng/mc-notre-serveur-manifest/refs/heads/main/mods_manifest.json",
   "server_name": "Nullos Gang",
-  "server_address": "localhost2"
+  "server_address": "localhost"
 }
