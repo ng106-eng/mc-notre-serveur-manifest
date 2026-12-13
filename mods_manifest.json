@@ -1,7 +1,15 @@
 {
   "minecraft_version": "26.4",
   "fabric_loader_version": "0.20.1",
-  "resourcepack": null,
+  "resourcepack": {
+    "name": "Release 16 Deep Freeze Game Drop",
+    "project_id": "r4GILswZ",
+    "file_name": "Faithful 64x - Release 16.zip",
+    "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/fP5oL5SI/Faithful%2064x%20-%20Release%2016.zip",
+    "hash_type": "sha512",
+    "hash": "471e4e65c1e8b3ccd43a0b267921e7b78e38932852b13c73506828cfe2ca6946a0f00ba6b67b7bb6b81d74428c416d96c9cc6c1d7998d0f3650f1fb4fc2cb3f2",
+    "minecraft_version": "26.4"
+  },
   "mods": [
     {
       "id": "1bokaNcj",
